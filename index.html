@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHAINBORN</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #0a0a0a; /* Pure black */
+            color: #ffffff;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        @media (min-width: 768px) {
+            body {
+                padding-left: 15%;
+                padding-right: 0;
+                align-items: flex-start;
+            }
+        }
+
+        h1 {
+            font-size: 1.5rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 800;
+            margin-bottom: 3rem;
+            color: #ffffff;
+        }
+
+        .data-block {
+            margin-bottom: 2.5rem;
+            width: 100%;
+            max-width: 800px;
+        }
+
+        .label {
+            font-size: 1rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            display: block;
+            letter-spacing: 0.5px;
+        }
+
+        .value {
+            font-family: "Courier New", Courier, monospace;
+            color: #a0a0a0;
+            font-size: 16px;
+            
+            /* FORCES ONE LINE */
+            white-space: nowrap;
+            overflow-x: auto; 
+            overflow-y: hidden;
+            
+            -webkit-overflow-scrolling: touch; 
+        }
+
+        /* Hide scrollbars */
+        .value { scrollbar-width: none; }
+        .value::-webkit-scrollbar { display: none; }
+
+        /* Mobile Adjustments */
+        @media (max-width: 768px) {
+            .value.hash {
+                font-size: 11px; /* Small font to fit hash on one line */
+                letter-spacing: -0.5px; 
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1>CHAINBORN</h1>
+
+    <div class="data-block">
+        <span class="label">Genesis Packet Hash (SHA-256):</span>
+        <div class="value hash">`c90e6af452282f2980ced3ed52b6a68fda7cd5660a77d1a565c1fdea832d9c94`</div>
+    </div>
+
+    <div class="data-block">
+        <span class="label">Timestamp:</span>
+        <div class="value">`Mon, 01 Dec 16:35 UTC`</div>
+    </div>
+
+</body>
+</html>
